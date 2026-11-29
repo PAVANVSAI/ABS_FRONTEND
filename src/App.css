@@ -1,0 +1,316 @@
+.hero {
+  background-color: #f0f7ff;
+  text-align: center;
+  padding: 90px 20px;
+}
+.hero-content {
+  max-width: 680px;
+  margin: 0 auto;
+}
+.hero-subtitle {
+  color: #0d9488;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+.hero h1 {
+  color: #1e3a8a;
+  font-size: 48px;
+  font-weight: 800;
+  margin: 12px 0 18px;
+}
+.hero-description {
+  color: #64748b;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease,transform 0.2s ease;
+}
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  color: #2563eb;
+  border: 2px solid #2563eb;
+  padding: 12px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.btn-secondary:hover {
+  background-color: #eff6ff;
+}
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+.navbar {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0d6efd;
+  color: white;
+  padding: 15px 40px;
+}
+.logo-container h2 {
+  font-size: 22px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+.nav-links a:hover {
+  opacity: 0.8;
+}
+.nav-links .book-btn {
+  background-color: white;
+  color: #0d6efd;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.nav-links .book-btn:hover {
+  background-color: #f0f4ff;
+  opacity: 1;
+}
+.main-content {
+  padding: 40px;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+  .hero {
+    padding: 50px 16px;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    max-width: 280px;
+  }
+}
+.register-section {
+  background-color: #f0f7ff;
+  min-height: calc(100vh - 70px);
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.register-card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  padding: 36px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.register-card h2 {
+  color: #1e3a8a;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  color: #0f172a;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.register-btn {
+  width: 100%;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.register-btn:hover {
+  background-color: #1d4ed8;
+}
+.register-card p {
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 8px;
+}
+.register-card p a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+.register-card p a:hover {
+  text-decoration: underline;
+}
+.doctors-section {
+  background-color: #f0f7ff;
+  min-height: calc(100vh -70px);
+  padding: 50px 20px;
+}
+.doctors-section h2 {
+  color: #1e3a8a;
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 32px;
+}
+.booking-form {
+  margin: 0 auto 40px auto;
+}
+
+.booking-form h3 {
+  color: #1e3a8a;
+  font-size: 22px;
+  text-align: center;
+}
+
+.booking-form > p {
+  color: #0d9488;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.booking-form .btn-secondary {
+  width: 100%;
+  cursor: pointer;
+}
+
+.doctors-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.doctors-card {
+  box-sizing: border-box;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.doctors-card h3 {
+  color: #1e3a8a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.doctors-card .speciality {
+  color: #0d9488;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.doctors-card p {
+  color: #475569;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .doctors-section {
+    padding: 32px 16px;
+  }
+
+  .doctors-section h2 {
+    font-size: 26px;
+  }
+}
+@media (max-width: 768px) {
+  .register-card {
+    padding: 20px;
+  }
+}
