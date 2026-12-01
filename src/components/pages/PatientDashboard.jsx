@@ -1,5 +1,6 @@
 import  {useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { API_BASE_URL } from '../api'
 function PatientDashboard() {
     const [profile,setProfile]=useState({})
     const [isEditing,setIsEditing]=useState(false)
@@ -13,7 +14,7 @@ function PatientDashboard() {
         }
         const fetchProfile=async() => {
             try {
-                const response=await fetch("http://localhost:8080/api/v1/patients/me", {
+                const response=await fetch(`${API_BASE_URL}/api/v1/patients/me`, {
                     method: 'GET',
                     headers: {
                         'Authorization' : `Bearer ${token}`
@@ -42,7 +43,7 @@ function PatientDashboard() {
         e.preventDefault()
         const token=localStorage.getItem('token')
         try {
-            const response=await fetch("http://localhost:8080/api/v1/patients/me" ,{
+            const response=await fetch(`${API_BASE_URL}/api/v1/patients/me` ,{
                 method: 'PUT',
                 headers: {
                     'Content-Type': 'application/json',

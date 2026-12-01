@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import { useNavigate, Link } from "react-router-dom"
-
+import {API_BASE_URL} from "../api.js"
 function MyAppointments() {
     const [appointments, setAppointments] = useState([])
     const [loading, setLoading] = useState(true)
@@ -14,7 +14,7 @@ function MyAppointments() {
                     navigate('/login')
                     return
                 }
-                const response = await fetch("http://localhost:8080/api/v1/appointments", {
+                const response = await fetch(`${API_BASE_URL}/api/v1/appointments`, {
                     method: 'GET',
                     headers: {
                         'Authorization': `Bearer ${token}`
@@ -53,7 +53,7 @@ function MyAppointments() {
             }
 
             const res = await fetch(
-                `http://localhost:8080/api/v1/appointments/${appointmentId}/cancel`,{
+                `${API_BASE_URL}/api/v1/appointments/${appointmentId}/cancel`,{
                 method: 'PATCH',
                 headers: {
                     'Content-Type': 'application/json',

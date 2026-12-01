@@ -1,4 +1,4 @@
-
+import { API_BASE_URL } from "../api";
 import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -20,7 +20,7 @@ function DoctorList() {
         const fetchDoctors = async () => {
             try {
                 const response = await fetch(
-                    "http://localhost:8080/api/v1/doctors"
+                    `${API_BASE_URL}/api/v1/doctors`
                 );
 
                 const data = await response.json();
@@ -57,7 +57,7 @@ function DoctorList() {
 
         try {
             const response = await fetch(
-                "http://localhost:8080/api/v1/doctoravailability",
+                `${API_BASE_URL}/api/v1/doctoravailability`,
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -108,7 +108,7 @@ function DoctorList() {
 
         try {
             const response = await fetch(
-                "http://localhost:8080/api/v1/appointments",
+                `${API_BASE_URL}/api/v1/appointments`,
                 {
                     method: "POST",
                     headers: {

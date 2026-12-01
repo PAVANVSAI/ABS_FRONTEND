@@ -1,5 +1,6 @@
 import { useState,useEffect } from "react";
 import { Link,useNavigate } from "react-router-dom";
+import { API_BASE_URL } from "../api";
 import PatientDashboard from "./PatientDashboard";
 const FIELDS =[
     {name: 'email',label: 'Email',type:'email'},
@@ -14,7 +15,7 @@ function Login() {
     const handleSubmit=async(e) => {
         e.preventDefault()
         try {
-            const response=await fetch("http://localhost:8080/public/auth/login" , {
+            const response=await fetch(`${API_BASE_URL}/public/auth/login` , {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
