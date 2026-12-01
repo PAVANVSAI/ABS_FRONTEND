@@ -154,7 +154,7 @@ function DoctorList() {
             alignItems: 'center',
             height: '100vh'
         }}>
-            <p>Loading Doctors...</p>;
+            <p>Loading Doctors...</p>
         </div>
     }
 

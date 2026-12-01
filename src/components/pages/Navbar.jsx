@@ -14,6 +14,7 @@ function Navbar() {
 
   return (
     <nav className="navbar">
+      <img src="/ABS Healthcare Booking Logo.png" alt="ABS Logo" Name="navbar-logo" />
       <div className="logo">
         <Link to="/" style={{ color: 'white', textDecoration: 'none' }}>
           <h2>HealthCare Clinic</h2>
