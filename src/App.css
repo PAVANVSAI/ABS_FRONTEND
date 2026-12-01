@@ -226,6 +226,11 @@
   font-weight: 600;
   text-decoration: none;
 }
+.navbar-logo {
+  height: 55px;
+  width: auto;
+  object-fit: contain;
+}
 .register-card p a:hover {
   text-decoration: underline;
 }
